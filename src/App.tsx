@@ -117,7 +117,6 @@ function App() {
       <Typography variant="h3" component="h1" gutterBottom align="center">
         Matrix Operation Calculator
       </Typography>
-      ``
       <Box sx={{ display: "flex", flexDirection: "column", gap: 3 }}>
         {/* Operation Selection */}
         <Paper sx={{ p: 2 }}>
